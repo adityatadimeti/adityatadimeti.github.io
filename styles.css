@@ -147,16 +147,55 @@ p:last-child {
     text-underline-offset: 2px;
 }
 
+.work-item .award {
+    font-weight: 700;
+    color: #111;
+}
+
 .work-item .note {
     font-size: 0.85rem;
     color: #888;
     margin-bottom: 0;
 }
 
+.news {
+    list-style: none;
+}
+
+.news li {
+    display: grid;
+    grid-template-columns: 5.2rem 1fr;
+    gap: 0.75rem;
+    margin-bottom: 0.45rem;
+    font-size: 0.95rem;
+    color: #444;
+}
+
+.news li:last-child {
+    margin-bottom: 0;
+}
+
+.news .date {
+    color: #888;
+    font-variant-numeric: tabular-nums;
+}
+
+.news a {
+    color: #111;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
 /* Links */
 a {
     color: #333;
     text-decoration: none;
+}
+
+a.text-link {
+    color: #111;
+    text-decoration: underline;
+    text-underline-offset: 2px;
 }
 
 /* Responsive */
